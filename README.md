@@ -8,19 +8,19 @@
 
 | Info | Nilai |
 | --- | --- |
-| Total upload | **626** |
-| Upload hari ini | 27 |
-| Suhu terakhir | 40°C (cpu) |
+| Total upload | **627** |
+| Upload hari ini | 28 |
+| Suhu terakhir | 44°C (cpu) |
 | Batas suhu | 50°C |
 | Status | Aman |
-| Update terakhir | 2026-12-11 05:51:49 WIB |
+| Update terakhir | 2026-12-11 05:56:06 WIB |
 
 ## Cara kerja
 
 - Suhu server dipantau terus oleh panel.
 - Di atas 50°C: repo diperbarui lebih sering.
 - Di bawah batas: tetap diperbarui terjadwal, hanya jam dan tanggalnya yang baru.
-- Maksimal 99 upload otomatis per hari. Tiap upload, total di atas bertambah dan nomornya tercatat di pesan commit.
+- Maksimal 100 upload otomatis per hari. Tiap upload, total di atas bertambah dan nomornya tercatat di pesan commit.
 
 ## Isi repo
 
