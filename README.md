@@ -8,12 +8,12 @@
 
 | Info | Nilai |
 | --- | --- |
-| Total upload | **1403** |
-| Upload hari ini | 4 |
-| Suhu terakhir | 51°C (cpu) |
+| Total upload | **1404** |
+| Upload hari ini | 5 |
+| Suhu terakhir | 36°C (cpu) |
 | Batas suhu | 50°C |
-| Status | Panas |
-| Update terakhir | 2026-12-19 00:41:33 WIB |
+| Status | Aman |
+| Update terakhir | 2026-12-19 00:55:40 WIB |
 
 ## Cara kerja
 
